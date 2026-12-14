@@ -1,21 +1,21 @@
-# Hi, I'm Faye 👋
+# Hi, I'm Faye
 
-Welcome to my GitHub. I'm building this space step by step — projects, experiments, and things I'm learning will live here.
+Banking professional exploring how AI agents can do real work — in corporate banking, private banking, channel operations and regulation.
 
-你好，我是 Faye。这里会慢慢记录我正在构建的项目、尝试的新想法，以及学习过程中的收获。
+HKUST MSc in Information Systems Management. Learning in public, building in the open.
 
 ## 🧩 My Agent Skills
 
 Creating skills that can help in daily life. Download and use them here:
 
 - [Faye-Agent-skills](https://github.com/wwwangfaye-commits/Faye-Agent-skills) — my skills catalog, organized by category
-- [github-idea-scout](https://github.com/wwwangfaye-commits/Faye-Agent-skills/tree/main/skills/discovery/github-idea-scout) — discover trending GitHub projects and ideas
+- [github-idea-scout](https://github.com/wwwangfaye-commits/Faye-Agent-skills/tree/main/skills/discovery/github-idea-scout) — discover trending GitHub projects and ideas, with a banking track and a general track
 
 ## 🌱 Currently exploring
 
 - AI agent skills and how they teach agents repeatable workflows
+- Banking technology, channel operations and regulatory technology
 - Managing GitHub with an AI agent, safely and step by step
-- 正在学习 AI Agent Skills，以及如何用 Agent 规范地管理 GitHub
 
 ## 📚 Learning from
 
