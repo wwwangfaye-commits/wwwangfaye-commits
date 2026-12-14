@@ -4,6 +4,13 @@ Welcome to my GitHub. I'm building this space step by step — projects, experim
 
 你好，我是 Faye。这里会慢慢记录我正在构建的项目、尝试的新想法，以及学习过程中的收获。
 
+## 🧩 My Agent Skills
+
+Creating skills that can help in daily life. Download and use them here:
+
+- [Faye-Agent-skills](https://github.com/wwwangfaye-commits/Faye-Agent-skills) — my skills catalog, organized by category
+- [github-idea-scout](https://github.com/wwwangfaye-commits/Faye-Agent-skills/tree/main/skills/discovery/github-idea-scout) — discover trending GitHub projects and ideas
+
 ## 🌱 Currently exploring
 
 - AI agent skills and how they teach agents repeatable workflows
@@ -14,12 +21,7 @@ Welcome to my GitHub. I'm building this space step by step — projects, experim
 
 - [anthropics/skills](https://github.com/anthropics/skills) — official Agent Skills examples
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP server
-
-## 🚀 Projects
-
-_Coming soon — the first project will be pinned here._
-
-_即将更新 — 第一个项目完成后会放在这里。_
+- [agent-skills-lab](https://github.com/wwwangfaye-commits/agent-skills-lab) — my learning notes and experiments
 
 ## 📫 Find me
 
