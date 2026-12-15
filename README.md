@@ -23,6 +23,10 @@ Creating skills that can help in daily life. Download and use them here:
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP server
 - [agent-skills-lab](https://github.com/wwwangfaye-commits/agent-skills-lab) — my learning notes and experiments
 
+## 🌐 Website
+
+- [faye-website](https://wwwangfaye-commits.github.io/faye-website/) — my personal homepage
+
 ## 📫 Find me
 
 - GitHub: [@wwwangfaye-commits](https://github.com/wwwangfaye-commits)
