@@ -16,6 +16,7 @@ Creating skills that can help in daily life. Download and use them here:
 - AI agent skills and how they teach agents repeatable workflows
 - Banking technology, channel operations and regulatory technology
 - Managing GitHub with an AI agent, safely and step by step
+- Hometown stories on video — and turning the craft behind them into reusable skills
 
 ## 📚 Learning from
 
